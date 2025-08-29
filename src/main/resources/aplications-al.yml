@@ -1,0 +1,11 @@
+#spring:
+#  datasource:
+#    url: jdbc:postgesql://
+#    username:
+#    password:
+#jpa:
+#  hibernate:
+#    dll-auto: update
+#  show-sql: false
+#  open-in-view: false
+
